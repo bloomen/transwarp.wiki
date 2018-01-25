@@ -1,6 +1,14 @@
 # transwarp wiki
 
-## Summary of nice to haves
+## New features
 
+- Use the Conan package manager and possibly deploy a package 
 - Investigate if the scheduling of tasks can be improved in terms of runtime and memory
 - Improve error reporting at compile time when the parent results do not fit the child's functor
+
+## New bugs and code improvements
+
+- Running the test target many times in release mode crashes on the Mac
+- Upgrade catch unit test framework to latest version
+- disable parallel build for continuous integration to prevent random build errors
+- constexpr variables shouldn’t use const as that is implicit
