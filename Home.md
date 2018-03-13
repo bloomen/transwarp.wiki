@@ -4,7 +4,6 @@
 
 - Use the Conan package manager and possibly deploy a package 
 - Investigate if the scheduling of tasks can be improved in terms of runtime and memory
-- Improve error reporting at compile time when the parent results do not fit the child's functor
 
 ## Bugs and code improvements
 
