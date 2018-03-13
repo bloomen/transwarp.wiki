@@ -10,4 +10,3 @@
 ## Bugs and code improvements
 
 - Running the test target many times in release mode crashes on the Mac
-- disable parallel build for continuous integration to prevent random build errors
