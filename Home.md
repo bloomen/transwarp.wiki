@@ -2,7 +2,7 @@
 
 ## New features
 
-- Use the Conan package manager and possibly deploy a package 
+[None]
 
 ## Bugs and code improvements
 
